@@ -1,0 +1,6 @@
+node_modules/
+accessibility-report.html
+__pycache__/
+.env
+package-lock.json
+package.json
